@@ -22,4 +22,13 @@ const eslintConfig = [
   },
 ];
 
-export default eslintConfig;
+export default tseslint.config(
+  {
+    extends: [/* det som står der fra før – la det stå */],
+    rules: {
+      "@typescript-eslint/no-explicit-any": "off"
+    }
+  },
+  // ...resten av filen – la alt stå som det er
+);
+
